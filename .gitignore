@@ -1,0 +1,13 @@
+# Ignore everything except project files
+.*
+!.gitignore
+Desktop/
+Documents/
+Downloads/
+OneDrive/
+AppData/
+Videos/
+Music/
+Pictures/
+PycharmProjects/
+VirtualBox VMs/
